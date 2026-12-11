@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://janimani-1.github.io/janilove-site/sitemap.xml
